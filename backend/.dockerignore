@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!target/
+target/*
+!target/blog-platform-backend-1.0.0.jar
+.env*
+*.log
